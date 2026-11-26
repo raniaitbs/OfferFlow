@@ -1,6 +1,7 @@
-﻿*.class
+*.class
 *.log
 *.jar
+!lib/junit-platform-console-standalone-1.11.4.jar
 out/
 target/
 build/
