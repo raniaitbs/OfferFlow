@@ -1,4 +1,4 @@
-package main.java.com.offerflow.app;
+package com.offerflow.app;
 import java.util.List;
 
 public class Provider {
